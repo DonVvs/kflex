@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Kflex mark">
+  <rect width="64" height="64" rx="12" fill="#161C23"/>
+  <g transform="translate(8, 12) scale(0.155)">
+    <path fill="#E30016" d="M 114.86 0 L 179.87 0 L 98.5 94.44 L 185.94 201.8 L 119.07 201.8 L 39.0 100.05 L 114.86 0 Z"/>
+    <path fill="#E30016" d="M 0 0 L 51.07 0 L 51.07 202.06 L 0 202.06 L 0 0 Z"/>
+    <path fill="#F3F4F6" transform="translate(-45, 0)" d="M 290 0 L 350 0 L 315 55 Z" opacity="0"/>
+  </g>
+  <g transform="translate(33, 21) scale(0.088)">
+    <path fill="#F3F4F6" d="M 191.08 290.77 L 132.23 223.27 L 161.91 191.35 L 244.23 290.91 L 191.08 290.77 Z"/>
+    <path fill="#F3F4F6" d="M 53.15 290.06 L 112.0 222.57 L 83.26 190.65 L 0 290.21 L 53.15 290.06 Z"/>
+    <path fill="#E30016" d="M 122.41 209.75 L 303.6 0 L 119.55 139.99 L 55.87 72.54 L 1.54 72.7 L 122.41 209.75 Z"/>
+  </g>
+</svg>
