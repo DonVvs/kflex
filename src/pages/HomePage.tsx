@@ -138,27 +138,45 @@ export function HomePage() {
           className="home-scroll-intro__expand"
         />
       </section>
-      {/* Product-led hero following the black brand reveal */}
+      {/* Product-led split-layout-technical hero */}
       <section id="home-hero" className="home-hero" aria-labelledby="home-hero-title">
         <div className="home-hero__grid">
-          <div className="home-hero__media">
-            <img
-              src="/images/hero-packaging.jpg"
-              alt="Flexible stand-up pouches and printed packaging roll stock"
-              fetchPriority="high"
-              decoding="async"
-            />
-            <span className="home-hero__image-note">Pouches / Laminates / Roll stock</span>
-          </div>
-
+          {/* Left Editorial & Technical Spec Panel */}
           <div className="home-hero__content">
-            <div>
-              <p className="home-hero__eyebrow">Kflex / Flexible packaging manufacturer</p>
+            {/* Top technical rail */}
+            <div className="home-hero__rail" aria-hidden="true">
+              <span><i className="tech-dot" /> KFLEX / FLEXIBLE PACKAGING</span>
+              <span>SPEC 01 · IN-UP 225302</span>
+            </div>
+
+            <div className="home-hero__body">
+              <p className="home-hero__eyebrow">Precision packaging manufacturer</p>
               <h1 id="home-hero-title">Flexible packaging, built around your product.</h1>
               <p className="home-hero__lead">
                 Printed laminates, roll stock and custom pouches for food and FMCG brands.
                 Share your product, pack size and filling process so our team can discuss a suitable format and production requirements.
               </p>
+
+              {/* Compact 2-column specification block */}
+              <dl className="home-hero__specs" aria-label="Manufacturing highlights">
+                <div>
+                  <dt>Annual Capacity</dt>
+                  <dd>{SITE.annualCapacity} / yr</dd>
+                </div>
+                <div>
+                  <dt>Core Processes</dt>
+                  <dd>Rotogravure · Solventless</dd>
+                </div>
+                <div>
+                  <dt>Product Range</dt>
+                  <dd>06 Flexible Formats</dd>
+                </div>
+                <div>
+                  <dt>Compliance</dt>
+                  <dd>ISO 22000 · BRC · SEDEX</dd>
+                </div>
+              </dl>
+
               <div className="home-hero__actions">
                 <Link to="/quote" className="home-hero__primary">
                   Discuss your requirements <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
@@ -168,12 +186,42 @@ export function HomePage() {
                 </Link>
               </div>
             </div>
+
             <div className="home-hero__foot">
               <Link to="/quality-and-certifications">Quality certificates <ArrowUpRight className="h-3 w-3" aria-hidden="true" /></Link>
               <Link to="/sustainability">Sustainability approach <ArrowUpRight className="h-3 w-3" aria-hidden="true" /></Link>
               <a href="#about-intro" aria-label="Scroll to learn about Kflex">
                 About Kflex <ArrowDown className="h-4 w-4" aria-hidden="true" />
               </a>
+            </div>
+          </div>
+
+          {/* Right Inset Technical Media Panel */}
+          <div className="home-hero__media">
+            {/* Top dark metadata rail */}
+            <div className="home-hero__media-rail" aria-hidden="true">
+              <span>FIG. 01 — PACKAGING SYSTEM</span>
+              <span>EST. {SITE.establishedYear}</span>
+            </div>
+
+            {/* Premium inset framed media window with corner markers */}
+            <div className="home-hero__frame">
+              <span className="tech-corner tech-corner--tl" aria-hidden="true" />
+              <span className="tech-corner tech-corner--tr" aria-hidden="true" />
+              <span className="tech-corner tech-corner--bl" aria-hidden="true" />
+              <span className="tech-corner tech-corner--br" aria-hidden="true" />
+              <img
+                src="/images/hero-packaging.jpg"
+                alt="Flexible stand-up pouches and printed packaging roll stock"
+                fetchPriority="high"
+                decoding="async"
+              />
+            </div>
+
+            {/* Bottom dark metadata rail */}
+            <div className="home-hero__media-foot">
+              <span>Pouches / Laminates / Roll stock</span>
+              <span>Barabanki, India</span>
             </div>
           </div>
         </div>

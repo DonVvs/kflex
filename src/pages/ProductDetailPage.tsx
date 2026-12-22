@@ -21,48 +21,77 @@ export function ProductDetailPage() {
 
   return (
     <>
-      {/* 1. Open Product Hero */}
-      <section className="border-b border-[#D9DDE0] bg-white py-12 lg:py-20">
-        <div className="mx-auto max-w-7xl px-5 sm:px-8">
-          <Link
-            to="/products"
-            className="mb-8 inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#4A5460] hover:text-[#E30016]"
-          >
-            <ArrowLeft className="h-3.5 w-3.5" /> Back to Products
-          </Link>
-
-          <div className="grid items-start gap-10 lg:grid-cols-12 lg:gap-14">
-            <div className="lg:col-span-5 lg:pt-4">
-              <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#E30016]">
-                {product.index} · {product.category}
-              </p>
-              <h1
-                className="mt-3 text-3xl font-normal leading-[1.08] tracking-[-0.02em] text-[#161C23] sm:text-4xl lg:text-5xl"
+      {/* 1. Split-Layout Technical Product Hero */}
+      <section className="border-b border-[#D9DDE0] bg-white">
+        <div className="mx-auto grid max-w-7xl lg:grid-cols-12">
+          {/* Left Technical Specification & Intro Panel */}
+          <div className="flex flex-col justify-between border-b border-[#D9DDE0] px-5 py-8 sm:px-8 lg:col-span-5 lg:border-b-0 lg:border-r lg:py-12 lg:pr-10">
+            <div className="flex items-center justify-between gap-4 border-b border-[#D9DDE0] pb-4 font-mono text-[10.5px] uppercase tracking-[0.14em] text-[#56606C]">
+              <Link
+                to="/products"
+                className="inline-flex items-center gap-1.5 font-semibold text-[#161C23] transition-colors hover:text-[#E30016]"
               >
+                <ArrowLeft className="h-3.5 w-3.5" /> Products
+              </Link>
+              <span>SPEC / {product.index}</span>
+            </div>
+
+            <div className="py-8 lg:py-10">
+              <p className="font-mono text-[10.5px] font-semibold uppercase tracking-[0.16em] text-[#E30016]">
+                <i className="tech-dot" aria-hidden="true" />
+                {product.category}
+              </p>
+              <h1 className="mt-3 text-3xl font-medium leading-[1.06] tracking-[-0.025em] text-[#161C23] sm:text-4xl lg:text-[3.1rem]">
                 {product.name}
               </h1>
-              <p className="mt-5 border-l-2 border-[#161C23] pl-5 text-sm leading-relaxed text-[#4A5460] sm:text-base">
-                {product.heroLead}
-              </p>
+              <p className="mt-5 text-sm leading-relaxed text-[#4A5460] sm:text-base">{product.heroLead}</p>
+
+              {/* Compact hairline spec facts */}
+              <dl className="mt-7 grid grid-cols-2 gap-x-6 gap-y-4 border-y border-[#D9DDE0] py-4 text-xs">
+                <div>
+                  <dt className="font-mono text-[10px] uppercase tracking-[0.12em] text-[#56606C]">Format ID</dt>
+                  <dd className="mt-1 font-semibold text-[#161C23] tabular-nums">KF-{product.index}</dd>
+                </div>
+                <div>
+                  <dt className="font-mono text-[10px] uppercase tracking-[0.12em] text-[#56606C]">Supply</dt>
+                  <dd className="mt-1 font-semibold text-[#161C23]">Custom to spec</dd>
+                </div>
+              </dl>
 
               <div className="mt-8 flex flex-wrap items-center gap-5">
                 <Link
                   to={`/quote?product=${encodeURIComponent(product.name)}`}
-                  className="btn-shine inline-flex items-center gap-2 rounded-lg bg-[#E30016] px-6 py-3.5 text-sm font-bold text-white hover:bg-[#B80012]"
+                  className="inline-flex min-h-[48px] items-center gap-2 bg-[#E30016] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#B80012]"
                 >
                   Request a Quote <ArrowRight className="h-4 w-4" />
                 </Link>
                 <Link
                   to="/manufacturing"
-                  className="border-b border-[#161C23]/30 pb-0.5 text-sm font-semibold text-[#161C23] hover:border-[#E30016] hover:text-[#E30016]"
+                  className="border-b border-[#161C23] pb-1 text-sm font-semibold text-[#161C23] transition-colors hover:border-[#E30016] hover:text-[#E30016]"
                 >
                   See Our Process
                 </Link>
               </div>
             </div>
 
-            {/* 2. Frameless Product Photography */}
-            <div className="lg:col-span-7">
+            <div className="flex items-center justify-between border-t border-[#D9DDE0] pt-4 font-mono text-[10px] uppercase tracking-[0.12em] text-[#56606C]">
+              <span>Barabanki Facility</span>
+              <span>Kflex Technical Sheet</span>
+            </div>
+          </div>
+
+          {/* Right Inset Framed Media Panel */}
+          <div className="flex flex-col justify-between bg-[#F5F4F1] p-5 sm:p-8 lg:col-span-7 lg:p-10">
+            <div className="flex items-center justify-between border-b border-[#D9DDE0] pb-3.5 font-mono text-[10px] uppercase tracking-[0.14em] text-[#56606C]">
+              <span>FIG. {product.index} — PRIMARY VIEW</span>
+              <span>{product.shortName}</span>
+            </div>
+
+            <div className="relative my-5 border border-[#161C23]/20 bg-white p-2 shadow-[0_18px_40px_-24px_rgba(22,28,35,0.22)]">
+              <span className="tech-corner tech-corner--dark-tl" aria-hidden="true" />
+              <span className="tech-corner tech-corner--dark-tr" aria-hidden="true" />
+              <span className="tech-corner tech-corner--dark-bl" aria-hidden="true" />
+              <span className="tech-corner tech-corner--dark-br" aria-hidden="true" />
               <div className="aspect-[4/3] overflow-hidden bg-[#EAE8E3]">
                 <img
                   src={product.image}
@@ -70,9 +99,12 @@ export function ProductDetailPage() {
                   className="h-full w-full object-cover"
                 />
               </div>
-              <div className="mt-6 grid gap-6 sm:grid-cols-2">
-                {product.secondaryImages.map((img) => (
-                  <figure key={img.src}>
+            </div>
+
+            <div className="grid gap-5 border-t border-[#D9DDE0] pt-5 sm:grid-cols-2">
+              {product.secondaryImages.map((img, i) => (
+                <figure key={img.src}>
+                  <div className="relative border border-[#D9DDE0] bg-white p-1">
                     <div className="aspect-[16/10] overflow-hidden bg-[#EAE8E3]">
                       <img
                         src={img.src}
@@ -82,14 +114,13 @@ export function ProductDetailPage() {
                         className="h-full w-full object-cover"
                       />
                     </div>
-                    <figcaption
-                      className="mt-2.5 text-sm text-[#4A5460]"
-                    >
-                      {img.caption}
-                    </figcaption>
-                  </figure>
-                ))}
-              </div>
+                  </div>
+                  <figcaption className="mt-2 flex items-baseline gap-2 text-xs text-[#4A5460]">
+                    <span className="font-mono text-[10px] font-semibold text-[#E30016]">0{i + 1}</span>
+                    <span>{img.caption}</span>
+                  </figcaption>
+                </figure>
+              ))}
             </div>
           </div>
         </div>
