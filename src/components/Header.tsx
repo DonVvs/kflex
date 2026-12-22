@@ -18,8 +18,16 @@ export function Header() {
   useEffect(() => {
     const onScroll = () => {
       setScrolled(window.scrollY > 24)
+      const hero = document.querySelector('#home-hero')
       const intro = document.querySelector('.home-scroll-intro')
-      setIntroActive(location.pathname === '/' && !!intro && intro.getBoundingClientRect().bottom > 0)
+      const triggerEl = hero ?? intro
+      const introRect = triggerEl?.getBoundingClientRect()
+      // Reveal the navbar once the split hero enters the top ~22% of the viewport (matching screenshot)
+      const isIntroCovering =
+        location.pathname === '/' &&
+        !!introRect &&
+        (hero ? introRect.top > 180 : introRect.bottom > 180)
+      setIntroActive(isIntroCovering)
     }
     onScroll()
     window.addEventListener('scroll', onScroll, { passive: true })
