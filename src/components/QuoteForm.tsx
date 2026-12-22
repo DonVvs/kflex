@@ -112,7 +112,7 @@ export function QuoteForm({ defaultProduct, defaultIndustry, compact = false }: 
   if (submittedRef) {
     const params = new URLSearchParams(location.search)
     return (
-      <div className="rounded-2xl border border-[#D9DDE0] bg-white p-8 shadow-sm sm:p-10">
+      <div className="rounded-2xl border border-[#D9DDE0] bg-white p-8 shadow-[0px_0px_0px_1px_rgba(0,0,0,0.06),0px_1px_1px_-0.5px_rgba(0,0,0,0.06),0px_3px_3px_-1.5px_rgba(0,0,0,0.06),_0px_6px_6px_-3px_rgba(0,0,0,0.06),0px_12px_12px_-6px_rgba(0,0,0,0.06),0px_24px_24px_-12px_rgba(0,0,0,0.06)] sm:p-10">
         <div className="flex h-12 w-12 items-center justify-center rounded-full bg-[#E30016]/10 text-[#E30016]">
           <CheckCircle2 className="h-6 w-6" />
         </div>
@@ -196,7 +196,7 @@ export function QuoteForm({ defaultProduct, defaultIndustry, compact = false }: 
     <form
       onSubmit={handleSubmit}
       noValidate
-      className="w-full min-w-0 max-w-full rounded-2xl border border-[#D9DDE0] bg-white p-5 shadow-[0_12px_40px_-20px_rgba(22,28,35,0.08)] sm:p-8 lg:p-10"
+      className="w-full min-w-0 max-w-full rounded-2xl border border-[#D9DDE0] bg-white p-5 shadow-[0px_0px_0px_1px_rgba(0,0,0,0.06),0px_1px_1px_-0.5px_rgba(0,0,0,0.06),0px_3px_3px_-1.5px_rgba(0,0,0,0.06),_0px_6px_6px_-3px_rgba(0,0,0,0.06),0px_12px_12px_-6px_rgba(0,0,0,0.06),0px_24px_24px_-12px_rgba(0,0,0,0.06)] sm:p-8 lg:p-10"
     >
       <div className="mb-7">
         <h3 className="text-xl font-bold text-[#161C23] sm:text-2xl">Tell us about your packaging requirement</h3>

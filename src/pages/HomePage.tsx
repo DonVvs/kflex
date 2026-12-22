@@ -473,7 +473,7 @@ export function HomePage() {
 
           {/* Product-to-Packaging Matrix */}
           <Reveal delay={0.1}>
-            <div className="mt-14 overflow-hidden rounded-3xl border border-[#D9DDE0] bg-white shadow-[0_18px_46px_-26px_rgba(22,28,35,0.16)]">
+              <div className="mt-14 overflow-hidden rounded-3xl border border-[#D9DDE0] bg-white shadow-[0px_0px_0px_1px_rgba(0,0,0,0.06),0px_1px_1px_-0.5px_rgba(0,0,0,0.06),0px_3px_3px_-1.5px_rgba(0,0,0,0.06),_0px_6px_6px_-3px_rgba(0,0,0,0.06),0px_12px_12px_-6px_rgba(0,0,0,0.06),0px_24px_24px_-12px_rgba(0,0,0,0.06)]">
               <div className="flex flex-col gap-2 border-b border-[#D9DDE0] bg-[#161C23] px-6 py-5 text-white sm:flex-row sm:items-center sm:justify-between">
                 <div className="flex items-center gap-2.5">
                   <Layers className="h-4 w-4 text-[#E30016]" />
@@ -775,7 +775,7 @@ export function HomePage() {
                 >
                   <Link
                     to={item.href}
-                    className="group block h-full overflow-hidden rounded-2xl border border-[#D9DDE0] bg-[#F5F4F1] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_22px_46px_-22px_rgba(22,28,35,0.2)]"
+                    className="group block h-full overflow-hidden rounded-2xl border border-[#D9DDE0] bg-[#F5F4F1] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0px_0px_0px_1px_rgba(0,0,0,0.06),0px_1px_1px_-0.5px_rgba(0,0,0,0.06),0px_3px_3px_-1.5px_rgba(0,0,0,0.06),_0px_6px_6px_-3px_rgba(0,0,0,0.06),0px_12px_12px_-6px_rgba(0,0,0,0.06),0px_24px_24px_-12px_rgba(0,0,0,0.06)]"
                   >
                     <div className="aspect-[4/3] overflow-hidden bg-[#EAE8E3]">
                       <img
@@ -810,7 +810,7 @@ export function HomePage() {
       <section className="border-t border-[#D9DDE0] bg-[#F5F4F1] py-20 lg:py-24">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <Reveal>
-            <div className="relative grid items-center gap-10 overflow-hidden rounded-3xl bg-[#161C23] p-8 text-white shadow-[0_30px_70px_-30px_rgba(22,28,35,0.5)] sm:p-12 lg:grid-cols-12">
+            <div className="relative grid items-center gap-10 overflow-hidden rounded-3xl bg-[#161C23] p-8 text-white shadow-[0_2.8px_2.2px_rgba(0,_0,_0,_0.034),_0_6.7px_5.3px_rgba(0,_0,_0,_0.048),_0_12.5px_10px_rgba(0,_0,_0,_0.06),_0_22.3px_17.9px_rgba(0,_0,_0,_0.072),_0_41.8px_33.4px_rgba(0,_0,_0,_0.086),_0_100px_80px_rgba(0,_0,_0,_0.12)] sm:p-12 lg:grid-cols-12">
               <div className="bg-engineering-grid pointer-events-none absolute inset-0 opacity-45" aria-hidden="true" />
               <div
                 className="animate-ambient-pulse pointer-events-none absolute -right-24 -bottom-24 h-80 w-80 rounded-full bg-[#E30016]/25 blur-[100px]"

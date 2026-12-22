@@ -37,14 +37,14 @@ export function CertificateGallery({ columns = 4 }: CertificateGalleryProps) {
       <StaggerGrid className={gridClass} stagger={0.08}>
         {CERTIFICATIONS.map((cert, idx) => (
           <StaggerItem key={cert.id}>
-            <figure className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[#D9DDE0] bg-white shadow-[0_12px_32px_-20px_rgba(22,28,35,0.18)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#E30016]/50 hover:shadow-[0_26px_54px_-22px_rgba(227,0,22,0.22)]">
+            <figure className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[#D9DDE0] bg-white shadow-[0px_0px_0px_1px_rgba(0,0,0,0.06),0px_1px_1px_-0.5px_rgba(0,0,0,0.06),0px_3px_3px_-1.5px_rgba(0,0,0,0.06),_0px_6px_6px_-3px_rgba(0,0,0,0.06),0px_12px_12px_-6px_rgba(0,0,0,0.06),0px_24px_24px_-12px_rgba(0,0,0,0.06)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#161C23]/30 hover:shadow-[0_2.8px_2.2px_rgba(0,_0,_0,_0.034),_0_6.7px_5.3px_rgba(0,_0,_0,_0.048),_0_12.5px_10px_rgba(0,_0,_0,_0.06),_0_22.3px_17.9px_rgba(0,_0,_0,_0.072),_0_41.8px_33.4px_rgba(0,_0,_0,_0.086),_0_100px_80px_rgba(0,_0,_0,_0.12)]">
               <button
                 type="button"
                 onClick={() => setActiveIndex(idx)}
                 className="relative block w-full cursor-zoom-in overflow-hidden bg-[#EAE8E3] p-2 text-left sm:p-4"
                 aria-label={`Inspect ${cert.name} certificate`}
               >
-                <div className="relative overflow-hidden rounded-md border border-[#D9DDE0] bg-white shadow-sm sm:rounded-lg">
+                <div className="relative overflow-hidden rounded-md border border-[#D9DDE0] bg-white shadow-[0px_2px_3px_-1px_rgba(0,0,0,0.1),0px_1px_0px_0px_rgba(25,28,33,0.02),0px_0px_0px_1px_rgba(25,28,33,0.08)] sm:rounded-lg">
                   <img
                     src={cert.imageUrl}
                     alt={`${cert.name} official certificate (${cert.certificateNo})`}
@@ -53,7 +53,7 @@ export function CertificateGallery({ columns = 4 }: CertificateGalleryProps) {
                     className="aspect-[1/1.414] w-full object-contain transition-transform duration-500 group-hover:scale-[1.03]"
                   />
                   <div className="pointer-events-none absolute inset-0 flex items-center justify-center bg-[#161C23]/0 transition-colors duration-250 group-hover:bg-[#161C23]/25">
-                    <span className="inline-flex translate-y-3 items-center gap-1.5 rounded-full bg-[#E30016] px-4 py-2 text-xs font-bold text-white opacity-0 shadow-lg transition-all duration-250 group-hover:translate-y-0 group-hover:opacity-100">
+                    <span className="inline-flex translate-y-3 items-center gap-1.5 rounded-full bg-[#E30016] px-4 py-2 text-xs font-bold text-white opacity-0 shadow-[0px_2px_3px_-1px_rgba(0,0,0,0.1),0px_1px_0px_0px_rgba(25,28,33,0.02),0px_0px_0px_1px_rgba(25,28,33,0.08)] transition-all duration-250 group-hover:translate-y-0 group-hover:opacity-100">
                       <Maximize2 className="h-3.5 w-3.5" /> Inspect Certificate
                     </span>
                   </div>
@@ -172,7 +172,7 @@ export function CertificateGallery({ columns = 4 }: CertificateGalleryProps) {
                 transition={{ duration: 0.25, ease: EASE_PREMIUM }}
                 src={active.imageUrl}
                 alt={`${active.name} certificate`}
-                className="max-h-full max-w-[calc(100%-5.5rem)] rounded-lg bg-white object-contain shadow-2xl"
+                className="max-h-full max-w-[calc(100%-5.5rem)] rounded-lg bg-white object-contain shadow-[0_2.8px_2.2px_rgba(0,_0,_0,_0.034),_0_6.7px_5.3px_rgba(0,_0,_0,_0.048),_0_12.5px_10px_rgba(0,_0,_0,_0.06),_0_22.3px_17.9px_rgba(0,_0,_0,_0.072),_0_41.8px_33.4px_rgba(0,_0,_0,_0.086),_0_100px_80px_rgba(0,_0,_0,_0.12)]"
               />
 
               <button

@@ -54,7 +54,7 @@ export function Header() {
       inert={introActive}
       className={`${location.pathname === '/' ? 'fixed' : 'sticky'} top-0 z-50 w-full transition-transform duration-300 ${introActive ? '-translate-y-full' : 'translate-y-0'} ${
         scrolled
-          ? 'border-b border-[#D9DDE0]/90 bg-[#F5F4F1]/92 backdrop-blur-xl shadow-[0_6px_30px_-10px_rgba(22,28,35,0.12)]'
+          ? 'border-b border-[#D9DDE0]/90 bg-[#F5F4F1]/92 backdrop-blur-xl shadow-[0px_2px_3px_-1px_rgba(0,0,0,0.1),0px_1px_0px_0px_rgba(25,28,33,0.02),0px_0px_0px_1px_rgba(25,28,33,0.08)]'
           : 'border-b border-[#D9DDE0]/60 bg-white'
       }`}
     >
@@ -121,7 +121,7 @@ export function Header() {
                   transition={{ duration: 0.18, ease: EASE_PREMIUM }}
                   className="absolute left-1/2 top-full w-[590px] -translate-x-1/2 pt-2.5"
                 >
-                  <div className="overflow-hidden rounded-2xl border border-[#D9DDE0] bg-white p-3 shadow-[0_30px_60px_-15px_rgba(22,28,35,0.18)]">
+                  <div className="overflow-hidden rounded-2xl border border-[#D9DDE0] bg-white p-3 shadow-[0px_0px_0px_1px_rgba(0,0,0,0.06),0px_1px_1px_-0.5px_rgba(0,0,0,0.06),0px_3px_3px_-1.5px_rgba(0,0,0,0.06),_0px_6px_6px_-3px_rgba(0,0,0,0.06),0px_12px_12px_-6px_rgba(0,0,0,0.06),0px_24px_24px_-12px_rgba(0,0,0,0.06)]">
                     <div className="grid grid-cols-2 gap-1.5">
                       {PRODUCTS.map((product) => (
                         <Link
@@ -200,7 +200,7 @@ export function Header() {
                   transition={{ duration: 0.18, ease: EASE_PREMIUM }}
                   className="absolute left-1/2 top-full w-[330px] -translate-x-1/2 pt-2.5"
                 >
-                  <div className="rounded-2xl border border-[#D9DDE0] bg-white p-2.5 shadow-[0_30px_60px_-15px_rgba(22,28,35,0.18)]">
+                  <div className="rounded-2xl border border-[#D9DDE0] bg-white p-2.5 shadow-[0px_0px_0px_1px_rgba(0,0,0,0.06),0px_1px_1px_-0.5px_rgba(0,0,0,0.06),0px_3px_3px_-1.5px_rgba(0,0,0,0.06),_0px_6px_6px_-3px_rgba(0,0,0,0.06),0px_12px_12px_-6px_rgba(0,0,0,0.06),0px_24px_24px_-12px_rgba(0,0,0,0.06)]">
                     <div className="flex flex-col gap-0.5">
                       {INDUSTRIES.map((ind) => (
                         <Link
@@ -255,7 +255,7 @@ export function Header() {
           </Link>
           <Link
             to="/quote"
-            className="btn-shine inline-flex items-center justify-center rounded-lg bg-[#E30016] px-4 py-2.5 text-sm font-bold text-white shadow-[0_6px_18px_-6px_rgba(227,0,22,0.55)] transition-all hover:bg-[#B80012] active:scale-[0.97]"
+            className="btn-shine inline-flex items-center justify-center rounded-lg bg-[#E30016] px-4 py-2.5 text-sm font-bold text-white shadow-[0px_2px_3px_-1px_rgba(0,0,0,0.1),0px_1px_0px_0px_rgba(25,28,33,0.02),0px_0px_0px_1px_rgba(25,28,33,0.08)] transition-all hover:bg-[#B80012] active:scale-[0.97]"
           >
             Request a Quote
           </Link>

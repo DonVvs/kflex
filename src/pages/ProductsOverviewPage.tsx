@@ -61,7 +61,7 @@ export function ProductsOverviewPage() {
               <Link
                 key={product.slug}
                 to={`/products/${product.slug}`}
-                className="group flex flex-col overflow-hidden rounded-2xl border border-[#D9DDE0] bg-white transition-all hover:-translate-y-0.5 hover:shadow-[0_18px_40px_-20px_rgba(15,17,21,0.16)]"
+                className="group flex flex-col overflow-hidden rounded-2xl border border-[#D9DDE0] bg-white transition-all hover:-translate-y-0.5 hover:shadow-[0px_0px_0px_1px_rgba(0,0,0,0.06),0px_1px_1px_-0.5px_rgba(0,0,0,0.06),0px_3px_3px_-1.5px_rgba(0,0,0,0.06),_0px_6px_6px_-3px_rgba(0,0,0,0.06),0px_12px_12px_-6px_rgba(0,0,0,0.06),0px_24px_24px_-12px_rgba(0,0,0,0.06)]"
               >
                 <div className="relative aspect-[4/3] overflow-hidden bg-[#D9DDE0]">
                   <img

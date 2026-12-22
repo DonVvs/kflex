@@ -25,7 +25,7 @@ export function MobileActionBar() {
         </Link>
         <Link
           to="/quote"
-          className="btn-shine inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-lg bg-[#E30016] px-3 text-xs font-bold text-white shadow-[0_6px_18px_-6px_rgba(227,0,22,0.65)] active:bg-[#B80012]"
+          className="btn-shine inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-lg bg-[#E30016] px-3 text-xs font-bold text-white shadow-[0px_2px_3px_-1px_rgba(0,0,0,0.1),0px_1px_0px_0px_rgba(25,28,33,0.02),0px_0px_0px_1px_rgba(25,28,33,0.08)] active:bg-[#B80012]"
         >
           Request a Quote <ArrowRight className="h-3.5 w-3.5" />
         </Link>
