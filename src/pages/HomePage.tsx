@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import {
-  ArrowDown,
   ArrowRight,
   ArrowUpRight,
   CheckCircle2,
@@ -16,8 +15,6 @@ import { SectionHeading } from '../components/SectionHeading'
 import { FinalCtaBand } from '../components/FinalCtaBand'
 import { CertificateGallery } from '../components/CertificateGallery'
 import { InfrastructureShowcase } from '../components/InfrastructureShowcase'
-import { KFlexLogo } from '../components/KFlexLogo'
-import ScrollExpand from '../components/ScrollExpand'
 import {
   EASE_PREMIUM,
   Reveal,
@@ -118,120 +115,51 @@ export function HomePage() {
 
   return (
     <>
-      <section className="home-scroll-intro" aria-label="Kflex introduction">
-        <ScrollExpand
-          src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="
-          alt=""
-          title={
-            <span className="home-scroll-intro__identity">
-              <KFlexLogo variant="dark" className="home-scroll-intro__logo" />
-              <span>Packaging that protects what matters.</span>
-              <a href="#home-hero" className="home-scroll-intro__enter">Enter website <ArrowRight className="h-4 w-4" aria-hidden="true" /></a>
-            </span>
-          }
-          scrollHint="Scroll to continue"
-          useWindowScroll
-          titleExitAtEnd
-          scrollDistance={0.55}
-          smoothing={0.05}
-          holdDistance={0}
-          className="home-scroll-intro__expand"
-        />
-      </section>
-      {/* Product-led split-layout-technical hero */}
-      <section id="home-hero" className="home-hero" aria-labelledby="home-hero-title">
-        <div className="home-hero__grid">
-          {/* Left Editorial & Technical Spec Panel */}
-          <div className="home-hero__content">
-            {/* Top technical rail */}
-            <div className="home-hero__rail" aria-hidden="true">
-              <span><i className="tech-dot" /> KFLEX / FLEXIBLE PACKAGING</span>
-              <span>SPEC 01 · IN-UP 225302</span>
-            </div>
-
-            <div className="home-hero__body">
-              <p className="home-hero__eyebrow">Precision packaging manufacturer</p>
-              <h1 id="home-hero-title">Flexible packaging, built around your product.</h1>
-              <p className="home-hero__lead">
-                Printed laminates, roll stock and custom pouches for food and FMCG brands.
-                Share your product, pack size and filling process so our team can discuss a suitable format and production requirements.
-              </p>
-
-              {/* Compact 2-column specification block */}
-              <dl className="home-hero__specs" aria-label="Manufacturing highlights">
-                <div>
-                  <dt>Annual Capacity</dt>
-                  <dd>{SITE.annualCapacity} / yr</dd>
-                </div>
-                <div>
-                  <dt>Core Processes</dt>
-                  <dd>Rotogravure · Solventless</dd>
-                </div>
-                <div>
-                  <dt>Product Range</dt>
-                  <dd>06 Flexible Formats</dd>
-                </div>
-                <div>
-                  <dt>Compliance</dt>
-                  <dd>ISO 22000 · BRCGS · SEDEX</dd>
-                </div>
-              </dl>
-
-              <div className="home-hero__actions">
-                <Link to="/quote" className="home-hero__primary">
-                  Discuss your requirements <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-                </Link>
-                <Link to="/products" className="home-hero__secondary">
-                  View packaging formats <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </Link>
-              </div>
-            </div>
-
-            <div className="home-hero__foot">
-              <Link to="/quality-and-certifications">Quality certificates <ArrowUpRight className="h-3 w-3" aria-hidden="true" /></Link>
-              <Link to="/sustainability">Sustainability approach <ArrowUpRight className="h-3 w-3" aria-hidden="true" /></Link>
-              <a href="#about-intro" aria-label="Scroll to learn about Kflex">
-                About Kflex <ArrowDown className="h-4 w-4" aria-hidden="true" />
-              </a>
-            </div>
-          </div>
-
-          {/* Right Inset Technical Media Panel */}
-          <div className="home-hero__media">
-            {/* Top dark metadata rail */}
-            <div className="home-hero__media-rail" aria-hidden="true">
-              <span>FIG. 01 — PACKAGING SYSTEM</span>
-              <span>EST. {SITE.establishedYear}</span>
-            </div>
-
-            {/* Premium inset framed media window with corner markers */}
-            <div className="home-hero__frame">
-              <span className="tech-corner tech-corner--tl" aria-hidden="true" />
-              <span className="tech-corner tech-corner--tr" aria-hidden="true" />
-              <span className="tech-corner tech-corner--bl" aria-hidden="true" />
-              <span className="tech-corner tech-corner--br" aria-hidden="true" />
+      {/* Spacious editorial landing hero: full-width all-products cover + tagline & CTAs below */}
+      <section id="home-hero" className="home-hero-cover" aria-labelledby="home-hero-title">
+        {/* Covering panoramic mosaic of all 6 real Kflex product formats */}
+        <div className="home-hero-cover__gallery" aria-label="Kflex flexible packaging product range">
+          {PRODUCTS.map((product) => (
+            <Link
+              key={product.slug}
+              to={`/products/${product.slug}`}
+              className="group home-hero-cover__tile"
+            >
               <img
-                src="/images/hero-packaging.jpg"
-                alt="Flexible stand-up pouches and printed packaging roll stock"
+                src={product.image}
+                alt={product.name}
                 fetchPriority="high"
                 decoding="async"
               />
-            </div>
+              <span className="home-hero-cover__label">
+                <span className="font-mono text-[10px] tracking-[0.14em] text-[#E30016]">{product.index}</span>
+                <span>{product.shortName}</span>
+              </span>
+            </Link>
+          ))}
+        </div>
 
-            {/* Bottom dark metadata rail */}
-            <div className="home-hero__media-foot">
-              <span>Pouches / Laminates / Roll stock</span>
-              <span>Barabanki, India</span>
+        {/* Generous whitespace below with sharp tagline and two clean CTAs */}
+        <div className="home-hero-cover__copy">
+          <div className="mx-auto max-w-4xl text-center">
+            <h1 id="home-hero-title" className="home-hero-cover__title">
+              Flexible packaging, built around your product.
+            </h1>
+            <p className="home-hero-cover__lead">
+              Printed laminates, roll stock and custom pouches for food and FMCG brands—manufactured in India with{' '}
+              {SITE.annualCapacity} annual capacity.
+            </p>
+            <div className="home-hero-cover__actions">
+              <Link to="/quote" className="home-hero__primary">
+                Request a Quote <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+              <Link to="/products" className="home-hero__secondary">
+                Explore Our Products <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
             </div>
           </div>
         </div>
       </section>
-      <div className="home-capability-strip" aria-label="Kflex manufacturing capabilities">
-        <span>Manufactured in India</span>
-        <span>{SITE.annualCapacity} annual capacity</span>
-        <span>Rotogravure printing</span>
-        <span>Solventless lamination</span>
-      </div>
 
       {/* ─── SECTION 2: COMPANY INTRO (CLEAN, OPEN EDITORIAL) ───────────── */}
       <section id="about-intro" className="relative bg-[#F5F4F1] py-12 lg:py-14">

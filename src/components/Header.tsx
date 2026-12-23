@@ -9,33 +9,16 @@ import { EASE_PREMIUM } from './MotionPrimitives'
 
 export function Header() {
   const [scrolled, setScrolled] = useState(false)
-  const [introActive, setIntroActive] = useState(() => window.location.pathname === '/')
   const [mobileOpen, setMobileOpen] = useState(false)
   const [openMenu, setOpenMenu] = useState<'products' | 'industries' | null>(null)
   const [mobileSection, setMobileSection] = useState<'products' | 'industries' | null>(null)
   const location = useLocation()
 
   useEffect(() => {
-    const onScroll = () => {
-      setScrolled(window.scrollY > 24)
-      const hero = document.querySelector('#home-hero')
-      const intro = document.querySelector('.home-scroll-intro')
-      const triggerEl = hero ?? intro
-      const introRect = triggerEl?.getBoundingClientRect()
-      // Reveal the navbar once the split hero enters the top ~22% of the viewport (matching screenshot)
-      const isIntroCovering =
-        location.pathname === '/' &&
-        !!introRect &&
-        (hero ? introRect.top > 180 : introRect.bottom > 180)
-      setIntroActive(isIntroCovering)
-    }
+    const onScroll = () => setScrolled(window.scrollY > 24)
     onScroll()
     window.addEventListener('scroll', onScroll, { passive: true })
-    window.addEventListener('resize', onScroll)
-    return () => {
-      window.removeEventListener('scroll', onScroll)
-      window.removeEventListener('resize', onScroll)
-    }
+    return () => window.removeEventListener('scroll', onScroll)
   }, [location.pathname])
 
   useEffect(() => {
@@ -50,12 +33,10 @@ export function Header() {
 
   return (
     <header
-      aria-hidden={introActive}
-      inert={introActive}
-      className={`${location.pathname === '/' ? 'fixed' : 'sticky'} top-0 z-50 w-full transition-transform duration-300 ${introActive ? '-translate-y-full' : 'translate-y-0'} ${
+      className={`sticky top-0 z-50 w-full transition-colors duration-200 ${
         scrolled
-          ? 'border-b border-[#D9DDE0]/90 bg-[#F5F4F1]/92 backdrop-blur-xl shadow-[0px_2px_3px_-1px_rgba(0,0,0,0.1),0px_1px_0px_0px_rgba(25,28,33,0.02),0px_0px_0px_1px_rgba(25,28,33,0.08)]'
-          : 'border-b border-[#D9DDE0]/60 bg-white'
+          ? 'border-b border-[#D9DDE0]/90 bg-[#F5F4F1]/95 backdrop-blur-xl shadow-[0px_2px_3px_-1px_rgba(0,0,0,0.1),0px_1px_0px_0px_rgba(25,28,33,0.02),0px_0px_0px_1px_rgba(25,28,33,0.08)]'
+          : 'border-b border-[#D9DDE0]/80 bg-white'
       }`}
     >
       <div className="mx-auto flex h-[74px] max-w-7xl items-center justify-between gap-6 px-5 sm:px-8">
