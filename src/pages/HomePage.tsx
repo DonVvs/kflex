@@ -173,7 +173,7 @@ export function HomePage() {
                 </div>
                 <div>
                   <dt>Compliance</dt>
-                  <dd>ISO 22000 · BRC · SEDEX</dd>
+                  <dd>ISO 22000 · BRCGS · SEDEX</dd>
                 </div>
               </dl>
 

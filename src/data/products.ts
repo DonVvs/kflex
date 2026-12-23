@@ -188,13 +188,13 @@ export const PRODUCTS: ProductItem[] = [
       { src: '/images/mfg-pouching.jpg', caption: 'Controlled corner gusset forming & sealing' },
     ],
     summary:
-      'Box-style flat-bottom pouches delivering structured geometry, five printable panels, and stable stacking.',
-    typicalApplication: 'Premium dry foods, bakery, pet & FMCG packs',
+      'Both-side-gusseted flexible pouches with inward pleated side folds, crisp seal edges, and compact shelf geometry.',
+    typicalApplication: 'Tea, coffee, dry foods, bakery, grains & FMCG packs',
     heroLead:
-      'Structured five-side-seal pouches engineered with a stable flat base and side gussets—offering five distinct printable panels for organized retail shelf presence.',
+      'Five-side-seal (both-side-gusseted) flexible pouches engineered with inward-folded accordion side gussets and clean heat seals—giving dry goods, powders, and staples efficient retail shelf presence.',
     formatBenefitTitle: 'Why five-side-seal pouches',
     formatBenefitBody:
-      'With dedicated front, back, left, right, and base panels, five-side-seal pouches combine the shelf efficiency of a carton with the lightweight flexibility of laminated film.',
+      'By folding both side gussets cleanly inward, five-side-seal pouches ship flat before filling and expand outward into a tidy, upright columnar shape with printable front, back, and side-gusset panels.',
     applications: [
       'Specialty dry foods and grains',
       'Confectionery and bakery assortments',
@@ -203,7 +203,7 @@ export const PRODUCTS: ProductItem[] = [
       'Agricultural and dry retail products',
     ],
     options: [
-      { label: 'Geometry & panels', value: 'Flat base with structured side gussets for upright display' },
+      { label: 'Geometry & panels', value: 'Both-side pleated accordion gussets with front, back, and side printable panels' },
       { label: 'Material structures', value: 'Assessed around fill weight and puncture resistance needs' },
       { label: 'Size range', value: 'Custom dimensions confirmed during project scoping' },
       { label: 'Print options', value: 'Rotogravure printing across coordinated panels' },
@@ -213,7 +213,7 @@ export const PRODUCTS: ProductItem[] = [
     relatedSlugs: ['stand-up-pouches', 'zipper-pouches', 'printed-flexible-laminates'],
     seoTitle: 'Five-Side-Seal Pouches | Kflex Flexible Packaging',
     seoDescription:
-      'Structured flat-bottom five-side-seal flexible pouches for premium dry food, bakery, and FMCG brands—manufactured by Kflex.',
+      'Both-side-gusseted five-side-seal flexible pouches for tea, coffee, dry food, grains, bakery, and FMCG brands—manufactured by Kflex.',
   },
   {
     slug: 'centre-seal-pouches',

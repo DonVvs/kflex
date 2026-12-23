@@ -127,8 +127,8 @@ export const CERTIFICATIONS: CertificationItem[] = [
   },
   {
     id: 'brc-foods',
-    name: 'BRC Global Standards-Foods',
-    shortLabel: 'BRC Global Standards',
+    name: 'BRCGS Global Standards-Foods',
+    shortLabel: 'BRCGS Global Standards',
     category: 'Food & Packaging Standard Registration',
     certificateNo: 'ICI/1151384/26',
     scope: 'Manufacturer of Flexible Packaging Material.',
