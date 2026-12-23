@@ -59,8 +59,10 @@
   letter-spacing: 0.18em;
 }
 
-/* ── Spacious Vertical Landing Hero (All-Products Cover + Tagline) ─────── */
+/* ── Spacious Vertical Landing Hero (Fits cleanly inside 100svh) ───────── */
 .home-hero-cover {
+  display: flex;
+  flex-direction: column;
   background: #f5f4f1;
   color: #161c23;
   border-bottom: 1px solid #d9dde0;
@@ -72,6 +74,7 @@
   gap: 2px;
   background: #f5f4f1;
   width: 100%;
+  flex-shrink: 0;
 }
 
 .home-hero-cover__tile {
@@ -119,25 +122,29 @@
 }
 
 .home-hero-cover__copy {
-  padding: clamp(3.25rem, 6.5vw, 5.75rem) 1.25rem clamp(3.5rem, 7vw, 6.25rem);
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(1.75rem, 4svh, 3rem) 1.25rem clamp(2rem, 4.5svh, 3.25rem);
 }
 
 .home-hero-cover__title {
   font-family: var(--font-display);
-  font-size: clamp(2.35rem, 5.2vw, 4.6rem);
+  font-size: clamp(2rem, 4vw, 3.75rem);
   font-weight: 400;
-  line-height: 1.02;
-  letter-spacing: -0.028em;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
   color: #161c23;
   text-wrap: balance;
 }
 
 .home-hero-cover__lead {
-  max-width: 600px;
-  margin: 1.5rem auto 0;
+  max-width: 580px;
+  margin: 0.95rem auto 0;
   color: #4a5460;
-  font-size: clamp(0.95rem, 1.3vw, 1.1rem);
-  line-height: 1.65;
+  font-size: clamp(0.92rem, 1.15vw, 1.04rem);
+  line-height: 1.55;
 }
 
 .home-hero-cover__actions {
@@ -145,17 +152,21 @@
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 1.25rem 2rem;
-  margin-top: 2.5rem;
+  gap: 1rem 2rem;
+  margin-top: 1.5rem;
 }
 
 @media (min-width: 1024px) {
+  .home-hero-cover {
+    min-height: calc(100svh - 74px);
+  }
   .home-hero-cover__gallery {
     grid-template-columns: repeat(6, minmax(0, 1fr));
+    height: clamp(220px, 43svh, 360px);
   }
   .home-hero-cover__tile {
-    aspect-ratio: 3 / 4;
-    max-height: 440px;
+    aspect-ratio: auto;
+    height: 100%;
   }
 }
 
