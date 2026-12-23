@@ -40,7 +40,12 @@ export function Header() {
       }`}
     >
       <div className="mx-auto flex h-[74px] max-w-7xl items-center justify-between gap-6 px-5 sm:px-8">
-        <Link to="/" className="shrink-0 py-1 transition-transform hover:scale-[1.02]" aria-label="Kflex Home">
+        <Link
+          to="/"
+          onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+          className="shrink-0 py-1 transition-transform hover:scale-[1.02]"
+          aria-label="Kflex Home"
+        >
           <KFlexLogo variant="light" className="h-[26px] w-auto sm:h-[29px]" />
         </Link>
 

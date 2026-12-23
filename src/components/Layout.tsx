@@ -3,6 +3,7 @@ import { useLocation } from 'react-router-dom'
 import { MotionConfig, motion } from 'framer-motion'
 import { Header } from './Header'
 import { Footer } from './Footer'
+import { ScrollToTopButton } from './ScrollToTopButton'
 import { ScrollProgressBar, EASE_PREMIUM } from './MotionPrimitives'
 
 export function Layout({ children }: { children: ReactNode }) {
@@ -34,6 +35,7 @@ export function Layout({ children }: { children: ReactNode }) {
           {children}
         </motion.main>
         <Footer />
+        <ScrollToTopButton />
       </div>
     </MotionConfig>
   )

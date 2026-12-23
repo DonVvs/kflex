@@ -12,7 +12,12 @@ export function Footer() {
         <div className="grid gap-12 lg:grid-cols-12">
           {/* Brand */}
           <div className="lg:col-span-4">
-            <Link to="/" aria-label="Kflex Home" className="inline-block">
+            <Link
+              to="/"
+              onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+              aria-label="Kflex Home"
+              className="inline-block"
+            >
               <KFlexLogo variant="dark" className="h-[28px] w-auto" />
             </Link>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-[#A3A8B3]">
