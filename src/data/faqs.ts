@@ -42,7 +42,7 @@ export const FAQS: FaqItem[] = [
   {
     question: 'What certifications does your facility hold?',
     answer:
-      'Kflex holds documentation covering ISO 9001:2015 (QMS/092020/19665), ISO 22000:2018 Food Safety Management System (FSMS/092020/21459), SEDEX/SMETA 4-Pillar (ICI/4866303/24), and BRCGS Global Standards-Foods (ICI/1151384/26). View full scopes, sites, and validity dates on our Quality and Certifications page, or request current PDF copies during enquiry.',
+      'Kflex holds documentation covering ISO 9001:2015 (QMS/092020/19665), ISO 22000:2018 Food Safety Management System (FSMS/092020/21459), SEDEX/SMETA 4-Pillar (ICI/4866303/24), and BRCGS Foods (ICI/1151384/26). View full scopes, sites, and validity dates on our Quality and Certifications page, or request current PDF copies during enquiry.',
   },
   {
     question: 'Are samples available?',

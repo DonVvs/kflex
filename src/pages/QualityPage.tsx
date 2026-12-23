@@ -9,7 +9,7 @@ import { FinalCtaBand } from '../components/FinalCtaBand'
 export function QualityPage() {
   usePageMeta(
     'Quality and Certifications | Kflex Flexible Packaging',
-    'View and download Kflex’s official certificates: ISO 9001:2015, ISO 22000:2018, SEDEX/SMETA 4-Pillar, and BRCGS Global Standards-Foods.'
+    'View and download Kflex’s official certificates: ISO 9001:2015, ISO 22000:2018, SEDEX/SMETA 4-Pillar, and BRCGS Foods.'
   )
 
   return (
