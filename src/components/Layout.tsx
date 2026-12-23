@@ -3,7 +3,6 @@ import { useLocation } from 'react-router-dom'
 import { MotionConfig, motion } from 'framer-motion'
 import { Header } from './Header'
 import { Footer } from './Footer'
-import { MobileActionBar } from './MobileActionBar'
 import { ScrollProgressBar, EASE_PREMIUM } from './MotionPrimitives'
 
 export function Layout({ children }: { children: ReactNode }) {
@@ -35,7 +34,6 @@ export function Layout({ children }: { children: ReactNode }) {
           {children}
         </motion.main>
         <Footer />
-        <MobileActionBar />
       </div>
     </MotionConfig>
   )

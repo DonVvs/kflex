@@ -8,7 +8,7 @@ import { SITE } from '../data/site'
 export function Footer() {
   return (
     <footer className="border-t border-[#2C3642] bg-[#161C23] text-white">
-      <div className="mx-auto max-w-7xl px-5 pb-28 pt-14 sm:px-8 md:py-16 lg:py-20">
+      <div className="mx-auto max-w-7xl px-5 py-14 sm:px-8 md:py-16 lg:py-20">
         <div className="grid gap-12 lg:grid-cols-12">
           {/* Brand */}
           <div className="lg:col-span-4">
