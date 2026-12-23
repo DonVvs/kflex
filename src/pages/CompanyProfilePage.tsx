@@ -49,7 +49,7 @@ export function CompanyProfilePage() {
             Printed laminates, roll stock and custom pouches for food and FMCG brands—manufactured in India with
             attention to quality, consistency and your product’s requirements.
           </p>
-          <div className="mt-10 grid grid-cols-2 gap-6 border-t border-white/15 pt-6 text-xs sm:grid-cols-4">
+          <div className="mt-10 grid grid-cols-3 gap-6 border-t border-white/15 pt-6 text-xs">
             <div>
               <p className="font-mono text-[#A9B2BC]">ANNUAL CAPACITY</p>
               <p className="mt-1 text-lg font-bold text-[#FF2438]">{SITE.annualCapacity}</p>
@@ -57,10 +57,6 @@ export function CompanyProfilePage() {
             <div>
               <p className="font-mono text-[#A9B2BC]">ESTABLISHED</p>
               <p className="mt-1 text-lg font-bold text-white">{SITE.establishedYear}</p>
-            </div>
-            <div>
-              <p className="font-mono text-[#A9B2BC]">FAMILY EXPERIENCE</p>
-              <p className="mt-1 text-lg font-bold text-white">{SITE.familyExperience}</p>
             </div>
             <div>
               <p className="font-mono text-[#A9B2BC]">MANUFACTURING BASE</p>
@@ -75,9 +71,8 @@ export function CompanyProfilePage() {
             <h2 className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#E30016]">01 · Company Overview</h2>
             <p className="mt-2 text-2xl font-bold text-[#161C23]">Packaging experience. Manufacturing precision.</p>
             <p className="mt-3 text-sm leading-relaxed text-[#4A5460]">
-              Established in {SITE.establishedYear} and backed by more than {SITE.familyExperience} of family
-              experience in packaging, Kflex works with food and FMCG brands to develop printed laminates, roll stock,
-              and flexible pouches suited to their products and packing lines.
+              Established in {SITE.establishedYear}, Kflex works with food and FMCG brands to develop printed
+              laminates, roll stock, and flexible pouches suited to their products and packing lines.
             </p>
           </section>
 

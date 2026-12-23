@@ -9,7 +9,7 @@ import { SITE } from '../data/site'
 export function AboutPage() {
   usePageMeta(
     'About Kflex — Packaging Experience & Manufacturing Precision',
-    'Established in 2022 and backed by more than 30 years of family experience in packaging, Kflex develops printed flexible laminates, roll stock, and custom pouches.'
+    'Established in 2022 with a production capacity of more than 6,000 MT per annum, Kflex develops printed flexible laminates, roll stock, and custom pouches.'
   )
 
   return (
@@ -24,9 +24,8 @@ export function AboutPage() {
             Packaging experience. Manufacturing precision.
           </h1>
           <p className="mt-6 max-w-2xl border-l-2 border-[#E30016] pl-5 text-base leading-relaxed text-[#C8CDD8] sm:text-lg">
-            Established in {SITE.establishedYear} and backed by more than {SITE.familyExperience} of family
-            experience in packaging, Kflex operates with a production capacity of{' '}
-              <strong className="font-semibold text-white">more than 6,000&nbsp;MT per annum</strong>—partnering
+            Established in {SITE.establishedYear}, Kflex operates with a production capacity of{' '}
+            <strong className="font-semibold text-white">more than 6,000&nbsp;MT per annum</strong>—partnering
             with food and FMCG brands to deliver printed laminates, roll stock and custom pouches.
           </p>
         </div>
@@ -43,9 +42,8 @@ export function AboutPage() {
               </h2>
             </blockquote>
             <p className="mt-6 pl-6 text-sm leading-relaxed text-[#4A5460] sm:text-base">
-              Drawing on over three decades of family background in packaging, Kflex was established in{' '}
-              {SITE.establishedYear} with a clear focus on disciplined printing, solventless lamination, accurate
-              slitting, and reliable pouch conversion.
+              Kflex was established in {SITE.establishedYear} with a clear focus on disciplined printing, solventless
+              lamination, accurate slitting, and reliable pouch conversion.
             </p>
             <p className="mt-4 pl-6 text-sm leading-relaxed text-[#4A5460]">
               We believe buyers deserve straightforward technical conversations—without overstated claims or rushed
